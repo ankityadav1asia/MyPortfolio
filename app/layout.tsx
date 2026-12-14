@@ -1,7 +1,8 @@
 import type React from "react"
 import type { Metadata, Viewport } from "next"
 import { Geist, Geist_Mono, Instrument_Serif } from "next/font/google"
-import { ThemeProvider } from "@/components/theme-provider"
+import { Backdrop } from "@/components/backdrop"
+import { Providers } from "@/components/providers"
 import "./globals.css"
 
 const geist = Geist({
@@ -47,8 +48,8 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f8f6f1" },
-    { media: "(prefers-color-scheme: dark)", color: "#141311" },
+    { media: "(prefers-color-scheme: light)", color: "#f8f4ee" },
+    { media: "(prefers-color-scheme: dark)", color: "#0f0c18" },
   ],
 }
 
@@ -64,9 +65,10 @@ export default function RootLayout({
       className={`${geist.variable} ${geistMono.variable} ${instrument.variable}`}
     >
       <body className="font-sans antialiased">
-        <ThemeProvider attribute="class" defaultTheme="dark" enableSystem disableTransitionOnChange>
+        <Providers>
+          <Backdrop />
           {children}
-        </ThemeProvider>
+        </Providers>
       </body>
     </html>
   )

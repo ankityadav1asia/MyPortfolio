@@ -1,35 +1,34 @@
-# Portfolio Website
+# Ankit Yadav — Portfolio
 
-A clean, modern portfolio for a Software Engineer specializing in AI & Backend development. Built with Next.js and Tailwind CSS, it features smooth animations and dark/light theme support.
+Personal site for an AI & Backend Engineer, featuring the Corpus case study. Live at [ankitss.vercel.app](https://ankitss.vercel.app).
 
-## Features
+## Design
 
-- **Minimalist Design** - Clean, modern typography and a focus on content.
-- **Responsive Layout** - A mobile-first design that adapts seamlessly to all screen sizes.
-- **Theme Toggle** - A functional dark/light mode switcher.
-- **Smooth Animations** - Subtle scroll-triggered animations and hover effects enhance the user experience.
-- **Modern Tech Stack** - Built with the latest standards, including Next.js, React, and TypeScript.
+A "liquid glass" look: frosted translucent panels over a drifting aurora of light, with motion throughout.
 
-## Built With
+- **Glass system** — backdrop-blurred panels with specular top edges, cursor spotlights and glowing rims, plus a light beam that runs around key borders.
+- **Living background** — four drifting aurora light sources with mouse parallax, a cursor light that glass panels catch, a faint grid and film grain.
+- **Hero** — an interactive neural-network canvas, letter-by-letter name reveal, rotating headline words, magnetic buttons, and a 3D-tilting terminal that types out a Corpus answer trace (with replay).
+- **Corpus case study** — a product shot that straightens in 3D as you scroll, count-up stats, an animated seven-step RAG pipeline, a bento grid with live mini-visuals, and a pinned horizontal-scroll gallery on desktop.
+- **Everything else** — tilt cards for projects, a rotating skills orbit, a scroll-drawn education timeline, copy-to-clipboard contact, a floating glass nav with a sliding active pill, and a scroll progress bar.
+- **Dark and light themes**, responsive down to small phones, and all motion respects `prefers-reduced-motion`.
 
-- **Framework**: [Next.js](https://nextjs.org/)
-- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
-- **Language**: [TypeScript](https://www.typescriptlang.org/)
-- **Deployment**: [Vercel](https://vercel.com/)
+## Built with
 
-## Getting Started
+- [Next.js](https://nextjs.org/) (App Router) and React, in TypeScript
+- [Tailwind CSS](https://tailwindcss.com/) v4
+- [Motion](https://motion.dev/) for animation
+- Deployed on [Vercel](https://vercel.com/)
 
-To run this project locally:
+## Run locally
 
 ```bash
-# Clone the repository
-git clone [https://github.com/ankityadav1asia/MyPortfolio.git](https://github.com/ankityadav1asia/MyPortfolio.git)
-
-# Navigate into the project directory
+git clone https://github.com/ankityadav1asia/MyPortfolio.git
 cd MyPortfolio
-
-# Install dependencies 
 npm install
+npm run dev
+```
 
-# Run the development server
-npm dev
+Then open http://localhost:3000.
+
+Content (profile, projects, skills, education) lives in `lib/data.ts`.
